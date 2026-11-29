@@ -205,6 +205,22 @@ footer a:hover { color: var(--accent); }
     </li>
   </ul>
 
+  <p class="section-label" data-i18n="sec_tool">工具</p>
+  <ul>
+    <li>
+      <a class="card" href="https://banner25387.github.io/holo-wheel/">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 13V5M12 13l6.9 4M12 13l-6.9 4"/><path d="M10 2h4l-2 3z"/></svg>
+        </span>
+        <span>
+          <span class="name" data-i18n="n_wheel">轉盤</span>
+          <span class="desc" style="display:block" data-i18n="d_wheel">直播用抽人・分隊轉盤</span>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+    </li>
+  </ul>
+
   <footer>
     <a href="https://bsky.app/profile/pcl25387.bsky.social">Bluesky</a>
   </footer>
@@ -215,11 +231,13 @@ footer a:hover { color: var(--accent); }
     zh: { bio: "學習中", sec_write: "寫作", sec_db: "資料庫", sec_game: "遊戲",
           d_life: "生活與遊戲筆記・ARK 馴服紀錄", d_108: "直播心得・學習筆記",
           d_towa: "常闇トワ様直播資料庫", n_ark: "ARK 全收集資料庫",
-          d_ark: "儀表板・全景・生物圖鑑", toggle: "日本語", html: "zh-Hant" },
+          d_ark: "儀表板・全景・生物圖鑑", sec_tool: "工具", n_wheel: "轉盤",
+          d_wheel: "直播用抽人・分隊轉盤", toggle: "日本語", html: "zh-Hant" },
     ja: { bio: "勉強中", sec_write: "書きもの", sec_db: "データベース", sec_game: "ゲーム",
           d_life: "日々のメモ・ARK テイム記録", d_108: "配信の感想と学習メモ",
           d_towa: "常闇トワ様配信データベース", n_ark: "ARK 全収集データベース",
-          d_ark: "ダッシュボード・全景図・生物図鑑", toggle: "中文", html: "ja" }
+          d_ark: "ダッシュボード・全景図・生物図鑑", sec_tool: "ツール", n_wheel: "ルーレット",
+          d_wheel: "配信用の抽選・チーム分けルーレット", toggle: "中文", html: "ja" }
   };
   function get() { try { return localStorage.getItem("pcl_lang"); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem("pcl_lang", v); } catch (e) {} }
